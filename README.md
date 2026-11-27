@@ -1,16 +1,55 @@
-## Hi there 👋
+👋 Hi, I’m Shehab Hany Helmy
 
-<!--
-**shehabhany4/shehabhany4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Front-End Developer | React.js Specialist
 
-Here are some ideas to get you started:
+I build modern, responsive, and user-friendly web applications with a passion for clean UI and great user experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🎓 Computer Science & Artificial Intelligence – Benha University
+* ⚛️ Focused on React.js and Front-End Development
+* 🚀 Building responsive and interactive web applications
+* 🌍 Based in Egypt
+* 📫 Reach me at: shehabhany4@outlook.com
+
+⸻
+
+🛠️ Tech Stack
+
+Frontend Development
+
+HTML5 · CSS3 · JavaScript · TypeScript · React.js · Bootstrap · Tailwind CSS
+
+Tools & Technologies
+
+Git · GitHub · VS Code · Redux · REST APIs
+
+⸻
+
+🚀 Featured Projects
+
+🏠 HOMI – Real Estate Platform
+
+A platform for architectural plans, construction cost estimation, favorites, and admin dashboard.
+
+Tech: React 19, Vite, Zustand, TanStack Query, Supabase.
+
+View Project · Live Demo
+
+📚 E-Book Store
+
+An online bookstore featuring a responsive interface and a catalog of 100+ books.
+
+🌐 Portfolio Website
+
+My personal portfolio showcasing my Front-End projects and development skills.
+
+⸻
+
+📊 GitHub Statistics
+
+⸻
+
+🤝 Let’s Connect
+
+LinkedIn · GitHub · Email
+
+Build • Code • Innovate 🚀
