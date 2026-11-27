@@ -17,7 +17,7 @@
 
 <p>I'm a Front-End Developer passionate about building modern, responsive, and interactive web applications.</p>
 
-<img src="./about.svg" alt="Computer Science & AI at Benha University · React.js · Quesna, Menoufia, Egypt · shehabhany4@outlook.com" width="100%" />
+<img src="./about.svg" alt="Computer Science & AI at Benha University · React.js · Quwesna, Menoufia, Egypt · shehabhany4@outlook.com" width="100%" />
 
 <br/><br/>
 
