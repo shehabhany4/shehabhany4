@@ -4,10 +4,10 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1326?style=for-the-badge&logo=vercel&logoColor=00C2FF)](https://shehabhany4-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1326?style=for-the-badge&logo=linkedin&logoColor=00C2FF)](https://www.linkedin.com/in/shehab-hany)
-[![Email](https://img.shields.io/badge/Email-0D1326?style=for-the-badge&logo=gmail&logoColor=00C2FF)](mailto:shehabhany4@outlook.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1326?style=for-the-badge&logo=github&logoColor=00C2FF)](https://github.com/shehabhany4)
+[![Portfolio](https://img.shields.io/badge/Portfolio-16224D?style=for-the-badge&logo=vercel&logoColor=00C2FF)](https://shehabhany4-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-16224D?style=for-the-badge&logo=linkedin&logoColor=00C2FF)](https://www.linkedin.com/in/shehab-hany)
+[![Email](https://img.shields.io/badge/Email-16224D?style=for-the-badge&logo=gmail&logoColor=00C2FF)](mailto:shehabhany4@outlook.com)
+[![GitHub](https://img.shields.io/badge/GitHub-16224D?style=for-the-badge&logo=github&logoColor=00C2FF)](https://github.com/shehabhany4)
 
 </div>
 
@@ -17,7 +17,7 @@
 
 <p>I'm a Front-End Developer passionate about building modern, responsive, and interactive web applications.</p>
 
-<img src="./about.svg" alt="Computer Science & AI at Benha University · React.js · Quwesna, Menoufia, Egypt · shehabhany4@outlook.com" width="100%" />
+<img src="./about.svg" alt="Computer Science & AI at Benha University · React.js · Quesna, Menoufia, Egypt · shehabhany4@outlook.com" width="100%" />
 
 <br/><br/>
 
