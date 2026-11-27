@@ -1,55 +1,94 @@
-👋 Hi, I’m Shehab Hany Helmy
+<div align="center">
 
-💻 Front-End Developer | React.js Specialist
+# 👋 Hi, I'm Shehab Hany Helmy
 
-I build modern, responsive, and user-friendly web applications with a passion for clean UI and great user experiences.
+### Front-End Developer | React.js Specialist
 
-* 🎓 Computer Science & Artificial Intelligence – Benha University
-* ⚛️ Focused on React.js and Front-End Development
-* 🚀 Building responsive and interactive web applications
-* 🌍 Based in Egypt
-* 📫 Reach me at: shehabhany4@outlook.com
+Building Modern • Responsive • User-Friendly Web Experiences
 
-⸻
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00C8FF?style=for-the-badge&logo=vercel&logoColor=white)](https://shehabhany4-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shehab-hany-891a41327/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shehabhany4@outlook.com)
 
-🛠️ Tech Stack
+</div>
 
-Frontend Development
+---
 
-HTML5 · CSS3 · JavaScript · TypeScript · React.js · Bootstrap · Tailwind CSS
+## 👨‍💻 About Me
 
-Tools & Technologies
+I'm a Front-End Developer passionate about building modern, responsive, and interactive web applications.
 
-Git · GitHub · VS Code · Redux · REST APIs
+- 🎓 Computer Science & AI – Benha University
+- ⚛️ Specialized in React.js and Front-End Development
+- 💡 Interested in modern web technologies and AI-powered tools
+- 🌍 Based in Quesna, Menoufia, Egypt
+- 📫 Email: **shehabhany4@outlook.com**
 
-⸻
+---
 
-🚀 Featured Projects
+## 🛠️ Tech Stack
 
-🏠 HOMI – Real Estate Platform
+### Frontend Development
 
-A platform for architectural plans, construction cost estimation, favorites, and admin dashboard.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,bootstrap,tailwind" />
+</p>
 
-Tech: React 19, Vite, Zustand, TanStack Query, Supabase.
+### Tools & Technologies
 
-View Project · Live Demo
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vite" />
+</p>
 
-📚 E-Book Store
+---
 
-An online bookstore featuring a responsive interface and a catalog of 100+ books.
+## 🚀 Featured Projects
 
-🌐 Portfolio Website
+### 🏠 HOMI – Architecture Platform
 
-My personal portfolio showcasing my Front-End projects and development skills.
+A platform for exploring architectural house plans, estimating construction costs, managing favorites, and an admin dashboard.
 
-⸻
+**Technologies:** React, Vite, Zustand, TanStack Query, Tailwind CSS, Supabase.
 
-📊 GitHub Statistics
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github)](https://github.com/shehabhany4/Depi-Project)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-00C8FF?style=flat&logo=vercel)](https://hommi-app.vercel.app)
 
-⸻
+---
 
-🤝 Let’s Connect
+### 📚 E-Book Store
 
-LinkedIn · GitHub · Email
+A React-based online bookstore with a responsive interface and user-friendly browsing experience.
 
-Build • Code • Innovate 🚀
+### 🛍️ Afaq Stores
+
+A cosmetics e-commerce project featuring authentication, cart, wishlist, search, filtering, and pagination.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=shehabhany4&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shehabhany4&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shehabhany4&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shehab_Hany-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shehab-hany-891a41327/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-shehabhany4-181717?style=for-the-badge&logo=github)](https://github.com/shehabhany4)
+
+[![Email](https://img.shields.io/badge/Email-shehabhany4-D14836?style=for-the-badge&logo=microsoftoutlook)](mailto:shehabhany4@outlook.com)
+
+**Build • Code • Innovate** 🚀
+
+</div>
