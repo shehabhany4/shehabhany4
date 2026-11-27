@@ -1,8 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Shehab Hany Helmy
-
-### Front-End Developer | React.js 
+<img src="./banner.svg" alt="Shehab Hany Helmy – Front-End Developer | React.js & TypeScript" width="100%" />
 
 *Building modern, responsive, and user-friendly web experiences.*
 
@@ -23,7 +21,7 @@ I'm a Front-End Developer passionate about building modern, responsive, and inte
 - 🎓 Computer Science & AI student at **Benha University**
 - ⚛️ Specialized in **React.js** and front-end development
 - 💡 Interested in modern web technologies and AI-powered tools
-- 📍 Based in **Quesna, Menoufia, Egypt**
+- 📍 Based in **Quwesna, Menoufia, Egypt**
 - 📫 Reach me at **shehabhany4@outlook.com**
 
 ---
