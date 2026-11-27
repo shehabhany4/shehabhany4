@@ -64,7 +64,7 @@
 <div align="center">
 <br/>
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=shehabhany4&show_icons=true&hide_border=true&bg_color=0d1326&title_color=7fe0ff&icon_color=a58bff&text_color=cfd8ff" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shehabhany4&layout=compact&hide_border=true&bg_color=0d1326&title_color=7fe0ff&text_color=cfd8ff" alt="Top Languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shehabhany4&hide=php,blade&layout=compact&hide_border=true&bg_color=0d1326&title_color=7fe0ff&text_color=cfd8ff" alt="Top Languages" />
 <br/>
 <img src="https://streak-stats.demolab.com?user=shehabhany4&hide_border=true&background=0D1326&ring=7FE0FF&fire=A58BFF&currStreakLabel=7FE0FF&sideLabels=CFD8FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9FB0E0" alt="GitHub Streak" />
 </div>
