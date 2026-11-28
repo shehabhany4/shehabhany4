@@ -41,8 +41,8 @@
 <br/><a href="https://github.com/shehabhany4/Depi-Project">Repository</a> · <a href="https://depi-project-xi.vercel.app">Live Demo</a>
 </td>
 <td width="50%" align="center">
-<a href="https://github.com/shehabhany4/Ebook_Store"><img src="./card-ebook.svg" alt="E-Book Store" width="100%" /></a>
-<br/><a href="https://github.com/shehabhany4/Ebook_Store">Repository</a>
+<a href="https://shehabhany4.github.io/Ebook_Store/"><img src="./card-ebook.svg" alt="E-Book Store" width="100%" /></a>
+<br/><a href="https://github.com/shehabhany4/Ebook_Store">Repository</a> · <a href="https://shehabhany4.github.io/Ebook_Store/">Live Demo</a>
 </td>
 </tr>
 <tr>
